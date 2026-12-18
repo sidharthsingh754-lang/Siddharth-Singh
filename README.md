@@ -3,7 +3,7 @@
 **Location:** Howrah, West Bengal, India  
 **Email:** sidharthsingh754@gmail.com  
 
-## Overview
+## About me
 
 First-year Bachelor of Business Administration (BBA General) student at Bhawanipur Global Campus, Kolkata (admitted 2026), with a strong academic foundation across secondary and higher secondary education. Focused on building core management, analytical, and communication skills for early-career business roles.
 
